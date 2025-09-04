@@ -12,10 +12,10 @@ int main() {
 
     std::string input;
     std::getline(std::cin, input);
-    std::cout << input << ": command not found" << std::endl;
-    if(input == 'exit 0'){
+        if(input == 'exit 0'){
       break;
     }
+    std::cout << input << ": command not found" << std::endl;
   }
   return 0;
 }
