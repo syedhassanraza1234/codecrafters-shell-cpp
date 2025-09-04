@@ -16,7 +16,7 @@ int main() {
       break;
     }
     if (input.find("echo") == 0){
-      cout << input.substr("echo".size()) << endl;
+      std::cout << input.substr("echo".size()) << std::endl;
     } else{
       std::cout << input << ": command not found" << std::endl;
     }
